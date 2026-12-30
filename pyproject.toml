@@ -9,7 +9,7 @@ description = "Imitation learning for a simulated MuJoCo robot arm: scripted exp
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Muhammad Haroon Khan" }]
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.10,<3.14"
 dependencies = [
     "mujoco>=3.1",
     "numpy>=1.26",
